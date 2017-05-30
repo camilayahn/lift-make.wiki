@@ -1,1 +1,1 @@
-Caso precise entrar em contato use o seguinte endereço: [http://ebarracuda.com.br/lift-make-original/](http://ebarracuda.com.br/lift-make-original/)
+Caso precise entrar em contato use o seguinte endereço: [http://ebarracuda.com.br/lift-make-original/](http://ebarracuda.com.br/lift-make-original/), [https://www.instagram.com/contato.camila.yahn/](https://www.instagram.com/contato.camila.yahn/) ou [https://www.youtube.com/watch?v=JhkhhiAVzwM](https://www.youtube.com/watch?v=JhkhhiAVzwM)
